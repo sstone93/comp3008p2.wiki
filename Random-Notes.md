@@ -1,0 +1,1 @@
+Emojis used came from [here](http://emojipedia.org/emoji-one/).
